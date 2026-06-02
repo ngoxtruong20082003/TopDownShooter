@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69a2ce925aaba204399b4e5dd18a9e0e, type: 3}
+  m_Name: Uzi
+  m_EditorClassIdentifier: 
+  id: 103
+  itemName: Uzi
+  icon: {fileID: 21300000, guid: b3955db5e83821543bc1d6f6007c3630, type: 3}
+  price: 50
+  type: 0
+  gunData: {fileID: 11400000, guid: 6c83da1c3e0d33c4b9f1c073ee61979c, type: 2}
+  healAmount: 0
+  manaAmount: 0
+  armoBonus: 0

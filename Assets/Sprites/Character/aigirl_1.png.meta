@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 673447e48be15e74db2400756293430a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7497396898509881629
+    second: aigirl_1_0
+  - first:
+      213: -2642083048922486311
+    second: aigirl_1_1
+  - first:
+      213: 4225723266692795178
+    second: aigirl_1_2
+  - first:
+      213: 8950257176634681447
+    second: aigirl_1_3
+  - first:
+      213: 7277726116454907238
+    second: aigirl_1_4
+  - first:
+      213: 2649859533349428717
+    second: aigirl_1_5
+  - first:
+      213: -1256208642005830587
+    second: aigirl_1_6
+  - first:
+      213: 3482908857683707447
+    second: aigirl_1_7
+  - first:
+      213: -4833013260339759143
+    second: aigirl_1_8
+  - first:
+      213: -1320427107106612131
+    second: aigirl_1_9
+  - first:
+      213: -3412359851287378370
+    second: aigirl_1_10
+  - first:
+      213: 5448466388335494461
+    second: aigirl_1_11
+  - first:
+      213: -9091001177197719652
+    second: aigirl_1_12
+  - first:
+      213: -4949055624233383562
+    second: aigirl_1_13
+  - first:
+      213: 8115719914379447431
+    second: aigirl_1_14
+  - first:
+      213: -4316114780237883480
+    second: aigirl_1_15
+  - first:
+      213: 4490580170652899269
+    second: aigirl_1_16
+  - first:
+      213: 2238818466631683961
+    second: aigirl_1_17
+  - first:
+      213: -5595555357116385500
+    second: aigirl_1_18
+  - first:
+      213: -2515681697914559744
+    second: aigirl_1_19
+  - first:
+      213: 7341667566351898192
+    second: aigirl_1_20
+  - first:
+      213: -1324849006476869323
+    second: aigirl_1_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: aigirl_1_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 41
+        width: 32
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d110ccb91ca1c0860800000000000000
+      internalID: 7497396898509881629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 77
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9e4e1277f655bd0800000000000000
+      internalID: -2642083048922486311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 40
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bc3561ce8c4aa30800000000000000
+      internalID: 4225723266692795178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 77
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76863bd4b73b53c70800000000000000
+      internalID: 8950257176634681447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_4
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 39
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66db0e7085daff460800000000000000
+      internalID: 7277726116454907238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_5
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 77
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded99fdb43136c420800000000000000
+      internalID: 2649859533349428717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_6
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 77
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544777155ec019ee0800000000000000
+      internalID: -1256208642005830587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 77
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7368c4f1727c55030800000000000000
+      internalID: 3482908857683707447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_8
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 77
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d732becb00bdecb0800000000000000
+      internalID: -4833013260339759143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 42
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c1d11ca86ecade0800000000000000
+      internalID: -1320427107106612131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_10
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 42
+        width: 32
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3606327bccd4a0d0800000000000000
+      internalID: -3412359851287378370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_11
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 39
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35846f1057dc9b40800000000000000
+      internalID: 5448466388335494461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_12
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 40
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fc874789646d180800000000000000
+      internalID: -9091001177197719652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_13
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 41
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6798be7812c615bb0800000000000000
+      internalID: -4949055624233383562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c86216344d0a070800000000000000
+      internalID: 8115719914379447431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_15
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 0
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a79b12a9741a14c0800000000000000
+      internalID: -4316114780237883480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_16
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 0
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7dd238fdeb15e30800000000000000
+      internalID: 4490580170652899269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_17
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f8a2c9881e11f10800000000000000
+      internalID: 2238818466631683961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_18
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 0
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4273b0a9c089852b0800000000000000
+      internalID: -5595555357116385500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_19
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 0
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003e9db03d0861dd0800000000000000
+      internalID: -2515681697914559744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_20
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 0
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0565967f0c7d2e560800000000000000
+      internalID: 7341667566351898192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aigirl_1_21
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 0
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531cae319d03d9de0800000000000000
+      internalID: -1324849006476869323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      aigirl_1_0: 7497396898509881629
+      aigirl_1_1: -2642083048922486311
+      aigirl_1_10: -3412359851287378370
+      aigirl_1_11: 5448466388335494461
+      aigirl_1_12: -9091001177197719652
+      aigirl_1_13: -4949055624233383562
+      aigirl_1_14: 8115719914379447431
+      aigirl_1_15: -4316114780237883480
+      aigirl_1_16: 4490580170652899269
+      aigirl_1_17: 2238818466631683961
+      aigirl_1_18: -5595555357116385500
+      aigirl_1_19: -2515681697914559744
+      aigirl_1_2: 4225723266692795178
+      aigirl_1_20: 7341667566351898192
+      aigirl_1_21: -1324849006476869323
+      aigirl_1_3: 8950257176634681447
+      aigirl_1_4: 7277726116454907238
+      aigirl_1_5: 2649859533349428717
+      aigirl_1_6: -1256208642005830587
+      aigirl_1_7: 3482908857683707447
+      aigirl_1_8: -4833013260339759143
+      aigirl_1_9: -1320427107106612131
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
