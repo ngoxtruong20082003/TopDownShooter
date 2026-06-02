@@ -445,6 +445,15 @@ public class DungeonGenerator : MonoBehaviour
         layout[bossPos] = RoomType.Boss;
         Debug.Log($"[DungeonGenerator] Boss dat tai {bossPos} phia tren phong {farthestCombat.Value}");
 
+        int floor = GameProgress.Instance != null ? GameProgress.Instance.currentFloor : 1;
+        bool shouldSpawnShop = (floor % 2 == 1); //chi dat shop o cac floor le ( 1, 3, 5 ...)
+
+        if(!shouldSpawnShop)
+        {
+            Debug.LogWarning($"[DungeonGenerator] Floor {floor} chẵn — bỏ qua spawn shop");
+            return;
+        }
+
         List<Vector2Int> leaves = new List<Vector2Int>();
 
         foreach(var kv in layout)
@@ -465,7 +474,22 @@ public class DungeonGenerator : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("Het phong la — khong co cho dat Shop.");
+            var fallback = new List<Vector2Int>();
+            foreach(var kv in layout)
+            {
+                if(kv.Value == RoomType.Combat && kv.Key != farthestCombat.Value)
+                    fallback.Add(kv.Key);
+            }
+            if(fallback.Count > 0)
+            {
+                Vector2Int shopPos = fallback[Random.Range(0, fallback.Count)];
+                layout[shopPos] = RoomType.Shop;
+                Debug.Log($"[DungeonGenerator] Khong co la — dat shop tam o {shopPos}");
+            }
+            else
+            {
+                Debug.LogWarning("Khong co combat room nao de dat shop");
+            }
         }
     } 
 

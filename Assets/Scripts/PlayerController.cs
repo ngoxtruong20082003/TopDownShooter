@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -50,7 +51,7 @@ public class PlayerController : MonoBehaviour
         if (stats != null)
             stats.Initialize(character);
 
-        if(GameProgress.Instance != null && GameProgress.Instance.savedLoadout != null)
+        if(GameProgress.Instance != null && GameProgress.Instance.savedLoadout != null && GameProgress.Instance.savedLoadout.Length > 0)
         {
             RestoreLoadout(GameProgress.Instance.savedLoadout, GameProgress.Instance.savedGunIndex);
         }
@@ -108,20 +109,6 @@ public class PlayerController : MonoBehaviour
         currentGunIndex = index;
         gun.EquipGun(loadout[index]);
     }
-
-    public void TryPickup(GunData newGun)
-    {
-        if (newGun == null) return;
-
-        if(Loadout[currentGunIndex] != null)
-        {
-           DropGun(Loadout[currentGunIndex], transform.position);
-        }
-
-        loadout[currentGunIndex] = newGun;
-        gun.EquipGun(newGun);
-    }
-
     private void FixedUpdate()
     {
         rb.velocity = moveInput * moveSpeed;
@@ -225,6 +212,33 @@ public class PlayerController : MonoBehaviour
         int idx = Mathf.Clamp(gunIndex, 0, loadout.Length - 1);
         if(loadout[idx] != null)
             EquipGunAt(idx);
+    }
+
+    public void TryPickup(GunData newGun)
+    {
+        if(newGun == null || loadout == null) return;
+
+        //Neu da co san sung nay trong loadout -> bo qua, khong drop gi
+        for(int i = 0; i < loadout.Length; i++)
+        {
+            if(loadout[i] == newGun) return;
+        }
+
+        //Co slot trong -> nhet vao
+        for(int i = 0; i < loadout.Length; i++)
+        {
+            if(loadout[i] == null)
+            {
+                loadout[i] = newGun;
+                EquipGunAt(i);
+                return;
+            }
+        }
+
+        //Het slot -> drop sung dang cam va thay
+        DropGun(loadout[currentGunIndex], transform.position);
+        loadout[currentGunIndex] = newGun;
+        gun.EquipGun(newGun);
     }
 
 }

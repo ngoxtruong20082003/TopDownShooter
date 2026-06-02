@@ -93,9 +93,9 @@ public class ShopSlot : MonoBehaviour
         switch(item.type)
         {
             case ShopItemType.Gun:
-                var gun = playerInside.GetComponentInChildren<Gun>();
-                if(gun != null && item.gunData != null) 
-                    gun.EquipGun(item.gunData);
+                var controller = playerInside.GetComponent<PlayerController>();
+                if (controller != null && item.gunData != null)
+                    controller.TryPickup(item.gunData);
                 break;
             case ShopItemType.HealthPotion:
                 playerInside.Heal(item.healAmount);

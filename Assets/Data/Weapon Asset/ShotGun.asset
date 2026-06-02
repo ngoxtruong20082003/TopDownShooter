@@ -17,8 +17,8 @@ MonoBehaviour:
   icon: {fileID: 21300000, guid: 5941e59fda667384bb305c196bce874c, type: 2}
   gunSprite: {fileID: 21300000, guid: 5941e59fda667384bb305c196bce874c, type: 2}
   damage: 3
-  fireRate: 0.04
-  manaCost: 3
+  fireRate: 0.6
+  manaCost: 2
   bulletSpeed: 10
   critChance: 0.05
   critMultiplier: 1.5
